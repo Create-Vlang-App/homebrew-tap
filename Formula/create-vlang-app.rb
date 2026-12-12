@@ -1,16 +1,16 @@
 class CreateVlangApp < Formula
   desc "V-native scaffolding CLI for the V programming language"
   homepage "https://github.com/Create-Vlang-App/create-vlang-app"
-  url "https://github.com/Create-Vlang-App/create-vlang-app/releases/download/create-vlang-app@0.2.3/create-vlang-app-darwin-aarch64", using: :nounzip
-  version "0.2.3"
-  sha256 "75b7fb1147afcb62b84e548cb9ada542a263b39b3310de0e5f86d2b9cbd17f2f"
+  url "https://github.com/Create-Vlang-App/create-vlang-app/releases/download/create-vlang-app@0.2.4/create-vlang-app-darwin-aarch64", using: :nounzip
+  version "0.2.4"
+  sha256 "1e40ba124b06cc4fd476ff649f6d5fff42eb4105bb461b17c63323216965cf63"
   license "MIT"
   depends_on :macos
 
   on_macos do
     on_intel do
-      url "https://github.com/Create-Vlang-App/create-vlang-app/releases/download/create-vlang-app@0.2.3/create-vlang-app-darwin-x86_64", using: :nounzip
-      sha256 "dc2b93f1f31541ef5c00f5e1497630a11fb0e6058742667d0d3a514031dc2310"
+      url "https://github.com/Create-Vlang-App/create-vlang-app/releases/download/create-vlang-app@0.2.4/create-vlang-app-darwin-x86_64", using: :nounzip
+      sha256 "16ebd7edd832cc79dd0d3c7de6180cb5615f55255527552dae4d4fd2b21a281a"
     end
   end
 
